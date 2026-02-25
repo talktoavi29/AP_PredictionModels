@@ -1,0 +1,1 @@
+This project repository is for data mining and predictive models development and clustering using different techniques
